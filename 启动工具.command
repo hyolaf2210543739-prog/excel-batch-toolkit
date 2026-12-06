@@ -1,12 +1,9 @@
 #!/bin/bash
-# 双击运行图形界面（macOS）
+# 双击运行图形界面（macOS）。Windows/Linux 直接：python3 gui.py
 cd "$(dirname "$0")" || exit 1
 
-PY="${PYTHON:-/Users/olaf/.dsh/dsh-runtimes/dsh-primary-runtime/dependencies/python/bin/python3}"
-if [ ! -x "$PY" ]; then
-  PY="$(command -v python3)"
-fi
-if [ -z "$PY" ]; then
+PY="${PYTHON:-python3}"
+if ! command -v "$PY" >/dev/null 2>&1; then
   echo "没找到 python3，请先安装 Python 3（https://www.python.org/downloads/）"
   read -r -p "按回车退出…" _
   exit 1
