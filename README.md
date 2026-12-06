@@ -62,3 +62,22 @@ python3 -m unittest discover -s tests -v
 ## License
 
 MIT
+
+## 安装（3 步）
+
+```bash
+git clone https://github.com/hyolaf2210543739-prog/excel-batch-toolkit.git
+cd excel-batch-toolkit
+python3 -m pip install pandas openpyxl
+```
+
+macOS 双击 `启动工具.command` 打开图形界面；Windows/Linux 运行 `python3 gui.py`。
+
+---
+
+## 需要一对一指导？
+
+- 远程安装 / 配置 / 按你的表格定制脚本：闲鱼搜 **哈士奇大师**，拍 1 元「问一个问题」并备注「表格」，我会远程装好并发你操作视频。
+- 企业/团队批量处理需求：同店铺私信说明数据量和字段，我出方案和报价。
+
+（本仓库代码 MIT 免费；付费的是"帮你装好、按你的表改好、随问随答"这部分。）
